@@ -1,0 +1,8 @@
+pandas
+numpy
+matplotlib
+seaborn
+PyMySQL
+mysql-connector-python
+jupyterlab
+ipykernel

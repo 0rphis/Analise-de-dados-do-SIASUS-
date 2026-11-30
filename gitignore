@@ -1,0 +1,48 @@
+# Ambientes virtuais Python
+.venv/
+venv/
+env/
+
+# Cache e arquivos compilados Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Credenciais e variáveis de ambiente
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs
+*.log
+
+# Arquivos temporários de sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dados locais e exportações
+data/
+dados/
+datasets/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.db
+*.sqlite
+*.sqlite3
+
+# Dumps com registros: não publicar sem revisão de privacidade
+database/dados.sql
+
+# Saídas geradas
+outputs/
+graficos/
