@@ -307,3 +307,8 @@ Não versione ambientes virtuais, credenciais, arquivos temporários ou bases co
 ## Estado da reprodução
 
 A documentação descreve o código Python, o notebook e a estrutura do banco identificada durante o desenvolvimento. Para que outra pessoa consiga reproduzir integralmente a análise, ainda é necessário disponibilizar uma forma autorizada de obter os dados das tabelas físicas e testar a restauração completa em uma instalação MySQL limpa.
+
+
+## Objetivo acadêmico
+
+Este projeto foi desenvolvido com finalidade acadêmica, como parte das atividades da faculdade. Seu objetivo foi colocar em prática conceitos de manipulação de tabelas em bancos de dados, utilização de bibliotecas Python e importação de dados externos para análise e processamento de informações.
