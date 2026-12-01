@@ -194,7 +194,6 @@ O script recebido contém os parâmetros de conexão diretamente no código:
 
 Esses valores refletem o ambiente de desenvolvimento e **não devem ser considerados credenciais universais**. O script precisa ser configurado com os dados do MySQL de cada pessoa. Para uso compartilhado, recomenda-se ler as credenciais de variáveis de ambiente ou de um arquivo `.env` não versionado e utilizar um usuário MySQL próprio para a aplicação, com permissões mínimas necessárias.
 
-Não publique senhas reais no repositório. O `.gitignore` fornecido ignora arquivos `.env`; mantenha apenas um `.env.example` com nomes de variáveis e valores fictícios.
 
 ## 6. Executar o processamento
 
@@ -296,7 +295,6 @@ git commit -m "docs: atualiza documentação do projeto"
 git push
 ```
 
-Não versione ambientes virtuais, credenciais, arquivos temporários ou bases com informações sensíveis.
 
 ## Observações sobre dependências
 
